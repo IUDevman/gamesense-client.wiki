@@ -27,5 +27,5 @@ rotate: true
 * Rotate: false 
 
 **video examples**
-crystalpvp.cc + helmet test: https://www.youtube.com/watch?v=smbCsoibLzk&feature=youtu.be
-2b2tpvp.org + distance test: https://www.youtube.com/watch?v=byL6kRbJoa0&feature=youtu.be
+* crystalpvp.cc + helmet test: https://www.youtube.com/watch?v=smbCsoibLzk&feature=youtu.be
+* 2b2tpvp.org + distance test: https://www.youtube.com/watch?v=byL6kRbJoa0&feature=youtu.be
