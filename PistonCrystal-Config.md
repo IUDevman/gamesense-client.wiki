@@ -3,25 +3,25 @@ Config made by TechAle:
 * Tested on 0b0t, 5b5t, and anarchy.pw
 
 Non-Strict server config:
-> Type: Swing/Packet
-> Place: Torch
-> Target: looking
-> Range: 6
-> Torch range: 5.5
-> Center break: 0.2
-> Block Per Tick: 4
-> All delays to 0, except Mid Hit Delay or 0 or 1
-> Stuck Check: 20
-> Max Y : 4
-> Trap Player: on/off
-> Rotate: off
-> No Glitch break: on/off
-> No Glitch Place: on
-> ByPass obsidian: on
-> AntiWeakness: off/on
-> Debug Mode: off
-> Speed meter: off
-> Chat Msg: on
+> * Type: Swing/Packet
+> * Place: Torch
+> * Target: looking
+> * Range: 6
+> * Torch range: 5.5
+> * Center break: 0.2
+> * Block Per Tick: 4
+> * All delays to 0, except Mid Hit Delay or 0 or 1
+> * Stuck Check: 20
+> * Max Y : 4
+> * Trap Player: on/off
+> * Rotate: off
+> * No Glitch break: on/off
+> * No Glitch Place: on
+> * ByPass obsidian: on
+> * AntiWeakness: off/on
+> * Debug Mode: off
+> * Speed meter: off
+> * Chat Msg: on
 
 General Explanation: 
 > Type: depends from server to server, try to see what’s better
